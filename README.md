@@ -39,8 +39,7 @@ The source signs become compact monochrome shapes, with a palette for each syste
 
 My code and the reference clock pages use the [MIT License](LICENSE), copyright 2026 Luke Steuber. The bundled fonts keep their own licenses (all SIL Open Font License 1.1); see [Third-party notices](THIRD_PARTY_NOTICES.md), which also covers the Klingon, Yautja and Tengwar names.
 
-## Around here
+## Related
 
-[Luke Steuber](https://github.com/lukeslp) · [Data Poems](https://github.com/data-poems) · [Ambient Time](https://github.com/ambient-time) · [Actually Useful AI](https://github.com/actually-useful-ai) · [One Impossible Thing](https://github.com/one-impossible-thing)
-
-Questions or collaboration: [luke@lukesteuber.com](mailto:luke@lukesteuber.com).
+- [In a browser](https://datapoems.io/clocks/numerals/)
+- [Pebble collection](https://ambient-time.com/watch/pebble/)
