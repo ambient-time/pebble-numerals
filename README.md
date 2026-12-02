@@ -2,8 +2,6 @@
 
 A Pebble watchface with twenty-nine ways to write the time. Choose a numeral system in phone settings; the watch remembers it. Roman is the default. Hours, minutes and optional seconds use each system’s own signs and reading direction. Two-part mode updates each minute; three-part mode updates each second. Existing standalone faces keep their own identities.
 
-[![Get Numerals](https://img.shields.io/badge/Pebble-Get_Numerals-2563eb?style=flat-square)](https://apps.repebble.com/8b3f12056e9d4aa0882a9a3e) [![MIT code license](https://img.shields.io/badge/Code-MIT-181717?style=flat-square)](LICENSE) [![Ambient Time collection](https://img.shields.io/badge/Ambient_Time-Collection-181717?style=flat-square)](https://ambient-time.com/watch/pebble/)
-
 <img src="reference/settings-previews/654b6f4f714d44368112f834d5b34480f5d626ec37490b81d046bf11b31de56c.png" alt="Roman numerals X over VIII on a Pebble Time 2" width="200"> <img src="reference/settings-previews/59eb627b2cc622b2c221c988b89740a757297942a4e33554f5d45f5b7af92379.png" alt="Maya numerals on a Pebble Time 2" width="200">
 
 These are the phone settings previews for Roman and Maya on a Pebble Time 2.
@@ -31,7 +29,7 @@ make build
 
 ### Sources and adaptations
 
-The source collection is [Systems of Representation](https://datapoems.io/clocks/numerals/). `systems.json` records the stable IDs, source URLs, hashes and guides. `reference/` freezes the source pages; `reference/live-source-check.json` records their exact match to the live pages. Fonts and their licenses are in `reference/fonts/`. The artwork generator verifies source and font hashes before running.
+The source collection is [Systems of Representation](https://datapoems.io/clocks/numerals/). `systems.json` records the stable IDs, source URLs, hashes and guides. I keep local copies of the source pages in `reference/`, with author bylines and gallery branding removed from the headers and header spelling standardized. Copyright and license notices and clock code are retained. `reference/live-source-check.json` preserves the previously recorded HTTP statuses and live-page hashes alongside the updated local hashes; the edited copies no longer match those historical live-page hashes. I have not rechecked the live pages. Fonts and their licenses are in `reference/fonts/`. The artwork generator verifies source and font hashes before running.
 
 The source signs become compact monochrome shapes, with a palette for each system on color watches. Paper textures, glows and decorative shading are omitted. Values remain local hours, minutes and seconds. Geometry scales uniformly. Dense tally values wrap after six groups of five; Aztec dots wrap after five dots. Aegean marks have clear gaps. The compact binary-family choices use filled and hollow circles, with their different place values explained in settings. Stable system IDs are append-only. No auxiliary decimal clock or face labels are part of the design.
 
