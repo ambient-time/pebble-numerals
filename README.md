@@ -2,6 +2,8 @@
 
 A Pebble watchface with twenty-nine ways to write the time. Choose a numeral system in phone settings; the watch remembers it. Roman is the default. Hours, minutes and optional seconds use each system’s own signs and reading direction. Two-part mode updates each minute; three-part mode updates each second. Existing standalone faces keep their own identities.
 
+[![Get Numerals](https://img.shields.io/badge/Pebble-Get_Numerals-2563eb?style=flat-square)](https://apps.repebble.com/8b3f12056e9d4aa0882a9a3e)
+
 <img src="reference/settings-previews/654b6f4f714d44368112f834d5b34480f5d626ec37490b81d046bf11b31de56c.png" alt="Roman numerals X over VIII on a Pebble Time 2" width="200"> <img src="reference/settings-previews/59eb627b2cc622b2c221c988b89740a757297942a4e33554f5d45f5b7af92379.png" alt="Maya numerals on a Pebble Time 2" width="200">
 
 These are the phone settings previews for Roman and Maya on a Pebble Time 2.
