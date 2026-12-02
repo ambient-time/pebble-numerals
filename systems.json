@@ -4,7 +4,7 @@
     "slug": "roman",
     "name": "Roman",
     "source": "https://datapoems.io/clocks/roman/",
-    "sourceSHA256": "997b2bd522249dfb1d6ed158b0412022749d1541eda5a0006137265f159c1135",
+    "sourceSHA256": "c77a19f6d834c69b5e9671f5729edb1302e978921640c3e988a554e59cfa421f",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Roman subtractive numerals. The midpoint marks zero."
   },
@@ -13,7 +13,7 @@
     "slug": "greek-ionic",
     "name": "Greek Ionic",
     "source": "https://datapoems.io/clocks/greek-ionic/",
-    "sourceSHA256": "fc85180bbc2a746ba8339a1a5feaede1fbbedcec1275304dd8ff6e85072d1fc0",
+    "sourceSHA256": "f234d9a8f53ba408efa21f6029c7de6e7bbb49b3179db1d7fc77b2bb1484b3eb",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Tens and units read left to right, followed by the numeral tick. A ring marks zero."
   },
@@ -22,7 +22,7 @@
     "slug": "glagolitic",
     "name": "Glagolitic",
     "source": "https://datapoems.io/clocks/glagolitic/",
-    "sourceSHA256": "7338f6d088b3f30ecd7007d80edcb8c4b4316134c2bcc978ac94a78a97aff103",
+    "sourceSHA256": "39441324013955aef2a9e7c91676b3ecd3c31dd3e58a304eec30fa06befad474",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Tens and units use Glagolitic letters. The source uses 0 for zero."
   },
@@ -31,7 +31,7 @@
     "slug": "etruscan",
     "name": "Etruscan",
     "source": "https://datapoems.io/clocks/etruscan/",
-    "sourceSHA256": "53233d8d4493e7a3942822d9b0bb85f0b4e02d5110a7c2c89b8b4fcbff4c8871",
+    "sourceSHA256": "65ade1f0dc52bbbe397f77cf2fe66f446eee4c2881b900d7e41462ccffba7969",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Additive signs read right to left: one, five, ten and fifty. A ring marks zero."
   },
@@ -40,7 +40,7 @@
     "slug": "aegean",
     "name": "Aegean",
     "source": "https://datapoems.io/clocks/aegean/",
-    "sourceSHA256": "f5f20fa7d94503f5040631668712e9ced817aa0b6abc8ed726b55e9519c21ab9",
+    "sourceSHA256": "222dc41b3161c91e5484cd2b7e2e307828498a245b77098c1a3f596f6a3dfe46",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Horizontal bars count tens; vertical strokes count ones. An empty group is zero."
   },
@@ -49,7 +49,7 @@
     "slug": "brahmi",
     "name": "Brahmi",
     "source": "https://datapoems.io/clocks/brahmi/",
-    "sourceSHA256": "9f7f5ada2c6337be87bd6c367533df21da4913bce07a82b3183ef31332d7a16d",
+    "sourceSHA256": "ca97822ff5dc017650d5de4e4f74970405ff914c354ef0325a71196ab9cf53a5",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Brahmi tens signs precede units signs. A ring marks zero."
   },
@@ -58,7 +58,7 @@
     "slug": "geez",
     "name": "Ge’ez",
     "source": "https://datapoems.io/clocks/geez/",
-    "sourceSHA256": "f429e402aaaf99f5b4274395e9aec67f2128003ed5a5fae6d52752bbd35cd383",
+    "sourceSHA256": "145d24cc6182dcd73e7970289d5b122a1b45b511af4a0b63852c1c4d17dd3cb8",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Ge’ez tens signs precede units signs. A ring marks zero."
   },
@@ -67,7 +67,7 @@
     "slug": "hangul",
     "name": "Hangul",
     "source": "https://datapoems.io/clocks/hangul/",
-    "sourceSHA256": "889276f072806cdf4e8ffb4724eb89d17029a2340c0c7237dad55815b973c75b",
+    "sourceSHA256": "2f05c4fe89bedb5bb4f9c34ad9faddf32cc18ac1de477a6f685d691187a507f1",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Sino-Korean number words in Hangul, preserving the source’s numeric convention."
   },
@@ -76,7 +76,7 @@
     "slug": "kaktovik",
     "name": "Kaktovik",
     "source": "https://datapoems.io/clocks/kaktovik/",
-    "sourceSHA256": "538881ca5b8674eb812a6519d0d79d47d071d2224b3ef5ba1a74a5c73aaf6d67",
+    "sourceSHA256": "209c8cf33a4c37a3877112691988292dd1879c27d5bb6e003118b7ca91f6ae04",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Two base-20 digits read left to right. The left digit counts twenties; the right counts ones."
   },
@@ -85,7 +85,7 @@
     "slug": "mayan",
     "name": "Maya",
     "source": "https://datapoems.io/clocks/mayan/",
-    "sourceSHA256": "0311a1f53c1cffe0b2fb6c6a1c1e7b9d214ea87b8ad24bdc3b8537334712c8ba",
+    "sourceSHA256": "724c84f2809d39d4add2282cd2460d2fe5954732e930afa78a535bf01205f9ac",
     "layout": "columns",
     "guide": "Read hours, minutes and optional seconds from left to right. Within each column, twenties sit above ones. Dots are one, bars five, and a shell is zero."
   },
@@ -94,7 +94,7 @@
     "slug": "babylonian",
     "name": "Babylonian",
     "source": "https://datapoems.io/clocks/babylonian/",
-    "sourceSHA256": "ccde018d2c6041c43f49e6b86b299463369daa7f99b4abb5d54908e81f1abb28",
+    "sourceSHA256": "e842b202bc578dfa313f8fb93087d1918912f94b27f446e14206d10ddbe42a57",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Corner wedges count tens; upright wedges count ones. Paired slashes mark an empty place."
   },
@@ -103,7 +103,7 @@
     "slug": "counting-rods",
     "name": "Counting Rods",
     "source": "https://datapoems.io/clocks/counting-rods/",
-    "sourceSHA256": "9ee6cb0a2c25a552fe3cc47e85b532ad0e27eb250056b63fdadc58bf5d37cd20",
+    "sourceSHA256": "84af5ea1659599f725254b1600f1e0ed738acf404234d4bb4bb77d6865f71b66",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. The tens digit uses horizontal rods; the units digit uses vertical rods. An open ring marks an empty place."
   },
@@ -112,7 +112,7 @@
     "slug": "runic",
     "name": "Runic Pentimal",
     "source": "https://datapoems.io/clocks/runic/",
-    "sourceSHA256": "f73c49946e1c663424547860ad7275415465f17ac51419b6b59f4ef38644009c",
+    "sourceSHA256": "0111e3e66683b1933db093ca96e727f5f312ead06e68d96efea3e92993f6ad40",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Each pair has a tens stave and a units stave. Twigs count one to four; a flag is five. This follows the source’s modern clock adaptation."
   },
@@ -121,7 +121,7 @@
     "slug": "cistercian-triple",
     "name": "Cistercian",
     "source": "https://datapoems.io/clocks/cistercian-triple/",
-    "sourceSHA256": "04de83780eaef82e554c85c49158028363e7d9b971ad6ad2e5c3542e8dba2c9f",
+    "sourceSHA256": "af734e5ea0ec030122dc9e89c9f1bc4a99f4fc45808bc391189c888be00e8197",
     "layout": "columns",
     "guide": "Read hours, minutes and optional seconds from left to right. Each stave is one number. Tens occupy the upper left; units the upper right. A bare stave means zero."
   },
@@ -130,7 +130,7 @@
     "slug": "ogham",
     "name": "Ogham",
     "source": "https://datapoems.io/clocks/ogham/",
-    "sourceSHA256": "0f0da90beb26c35e9267af560b0ff0401a8cc9c6472686924d3b81fa1d185a3e",
+    "sourceSHA256": "e05a153214675678083cf6ed81ecdda3ab4b46132a4c689e0fed50fd4283abea",
     "layout": "columns",
     "guide": "Read hours, minutes and optional seconds from left to right. Each stem has a tens group above a units group. Side strokes mean one to five; crossing strokes mean six to nine. Rings mark zero. This is the source’s decimal adaptation, not a historical numeral convention."
   },
@@ -139,7 +139,7 @@
     "slug": "tally",
     "name": "Tally",
     "source": "https://datapoems.io/clocks/tally/",
-    "sourceSHA256": "886580e47ffb521618db3c6ba2deff0b988883f2932728af1437b9618857b10d",
+    "sourceSHA256": "b8932a9616f889aad0e14697836e122a33be7ca8ee65b9103abe6437b6809c3f",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Crossed groups count five, with remaining strokes counting ones. An empty group means zero. Dense values wrap after six crossed groups."
   },
@@ -148,7 +148,7 @@
     "slug": "binary",
     "name": "Binary",
     "source": "https://datapoems.io/clocks/binary/",
-    "sourceSHA256": "cac99df7dd036d34d7c58671ea03f42e08cb10d9f877406f791afedecd230a8c",
+    "sourceSHA256": "264a130cac65b0fb5b434d3e8176b10777095f323429b3293fd38d921deaa96b",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Six circles have weights 32, 16, 8, 4, 2 and 1 from left to right. Add the filled circles."
   },
@@ -157,7 +157,7 @@
     "slug": "ternary",
     "name": "Balanced Ternary",
     "source": "https://datapoems.io/clocks/ternary/",
-    "sourceSHA256": "8247d49483f8ffd44cb203e4cc96de1b5cf55dafe5921231ed1a95ffe6294e44",
+    "sourceSHA256": "9aae97b336ebe1775ac5f779441217741841b40e0635b0f31584a4223bea1d89",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Five places have weights 81, 27, 9, 3 and 1. Up triangles add; down triangles subtract; dashes mean zero."
   },
@@ -166,7 +166,7 @@
     "slug": "negabinary",
     "name": "Negabinary",
     "source": "https://datapoems.io/clocks/negabinary/",
-    "sourceSHA256": "f5e9c5497f2be0ee81c2a23c260e71dc1e6d859807a4f9ca4b78fd7b561aea10",
+    "sourceSHA256": "28b60442602aba1270896f7d22d8c281d4bee1c03f022e6852e8f3471a10cbbe",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Seven places have weights 64, −32, 16, −8, 4, −2 and 1. Add the weights of filled circles."
   },
@@ -175,7 +175,7 @@
     "slug": "bcd",
     "name": "Binary-Coded Decimal",
     "source": "https://datapoems.io/clocks/bcd/",
-    "sourceSHA256": "2b47d0f9b3e5199ced571f8e2c2fa5772d82cfe7a859e870c9c660e18cfe7aa8",
+    "sourceSHA256": "564103a132e82c23ec81d332834d72868d3eaa569bbeea4b7a23284d958f64a7",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Each decimal digit has four circles with weights 8, 4, 2 and 1. The tens digit comes first."
   },
@@ -184,7 +184,7 @@
     "slug": "gray-code",
     "name": "Gray Code",
     "source": "https://datapoems.io/clocks/gray-code/",
-    "sourceSHA256": "ac9de847e14ce5bc98a0fb2307ae76a8dc6e8742a5662065b59876f5c6d87a20",
+    "sourceSHA256": "94a9ab8a4fcc92a191ab298fe21b357b0472205477a0d07b948d1aa4261e22d2",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Six circles show reflected binary Gray code. To decode, carry the running exclusive-or from left to right."
   },
@@ -193,7 +193,7 @@
     "slug": "hex-clock",
     "name": "Hexadecimal",
     "source": "https://datapoems.io/clocks/hex-clock/",
-    "sourceSHA256": "fe13a5ba52f72d95e1534295746981ddf99d2cdb1bd7f6b4ea359e49eb352053",
+    "sourceSHA256": "d8b831ecfd40340e1dd283dff4e15f1883d38e06787ea9b62adf0d40f4cf0d3e",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Each pair uses base sixteen: 0–9, then A–F for ten through fifteen."
   },
@@ -202,7 +202,7 @@
     "slug": "factoradic",
     "name": "Factoradic",
     "source": "https://datapoems.io/clocks/factoradic/",
-    "sourceSHA256": "5258e9e4642d668462ad0d25b1ca4766a518d4dd84d5a988a52127c6ff67f7fa",
+    "sourceSHA256": "bae63a71f8ddab6a81cd5f61ff32fd7a647ba4ba03875a7b0368e090a928daf6",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Four columns have weights 24, 6, 2 and 1. Multiply each dot count by its column weight, then add."
   },
@@ -211,7 +211,7 @@
     "slug": "brass",
     "name": "Braille",
     "source": "https://datapoems.io/clocks/brass/",
-    "sourceSHA256": "abf0851187143d62595912a279776fb4849cff34ffa3cca8c55e2ca8c50599da",
+    "sourceSHA256": "4b3d25b0881e85bc2aeecf555722ea326adb2dd74a8e0b2279363f9d40bad639",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Each group starts with the Braille number sign, followed by two decimal digits. This is visual Braille on a flat screen."
   },
@@ -220,7 +220,7 @@
     "slug": "iching",
     "name": "I Ching",
     "source": "https://datapoems.io/clocks/iching/",
-    "sourceSHA256": "36e8bb7ee58db0fe29199b3f32d0ee63a9fa47b27b7a5b6d73fab47f0368f5af",
+    "sourceSHA256": "869f9f18691a2857810f7e9d6a67ed75764f1953b0d581a3dc3be069ac99225f",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Six lines encode the value in binary. The bottom line is worth one, then two, four, eight, sixteen and thirty-two. Solid adds; broken means zero."
   },
@@ -229,7 +229,7 @@
     "slug": "aztec",
     "name": "Aztec",
     "source": "https://datapoems.io/clocks/aztec/",
-    "sourceSHA256": "bb18b62638a6566773687f1348c960a45e7c365c2ef5c48ef879f1e6a4639de3",
+    "sourceSHA256": "a970137933e885971a4c992d93ce2815a8b794153ce17f410b8047f100416919",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Flags count twenties; dots count ones. An empty group is zero. Dots wrap in rows of five."
   },
@@ -238,7 +238,7 @@
     "slug": "tengwar",
     "name": "Tengwar",
     "source": "https://datapoems.io/clocks/tengwar/",
-    "sourceSHA256": "9e03357693d2ee944a96e329f7b3a7babe7bb46e1bb67679ad85b93c599d2cb9",
+    "sourceSHA256": "5f028bfd9fb05335d5c4ffb0e55a8566e5205bb3d427ace3a201545a41bf8cf1",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Two base-twelve Tengwar digits include distinct signs for ten and eleven. This follows the source’s left-to-right clock convention."
   },
@@ -247,7 +247,7 @@
     "slug": "klingon",
     "name": "Klingon",
     "source": "https://datapoems.io/clocks/klingon/",
-    "sourceSHA256": "11fd92375cfd98a8b4ec2a8e3c2365c810d5cab9513b28a0456756812684d7c5",
+    "sourceSHA256": "cd909043c54ac05deb25b77d64033f9e0133a3aaa45fc1512b203e2a88bbd4f0",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Two decimal digits use the source’s pIqaD numeral font."
   },
@@ -256,7 +256,7 @@
     "slug": "yautja",
     "name": "Yautja",
     "source": "https://datapoems.io/clocks/yautja/",
-    "sourceSHA256": "76a0fddb2b11725f4c03315f80737c914fbb99e3c2036230c922ffe90f05ecbc",
+    "sourceSHA256": "fde3e64b5d3936e841fdbefbb2e6a5a211c6c5a9d171354c18a712bca538a236",
     "layout": "rows",
     "guide": "Read hours, minutes and optional seconds from top to bottom. Two decimal digits use the source’s fictional tally-like signs. A dot marks zero; these are a clock adaptation."
   }
